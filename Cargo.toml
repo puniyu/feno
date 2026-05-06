@@ -1,0 +1,40 @@
+[workspace]
+members = ["crates/*"]
+resolver = "2"
+
+[workspace.package]
+authors = ["wuliya <3369906077@qq.com>"]
+license = "MIT"
+readme = "README.md"
+homepage = "https://github.com/puniyu/feno"
+repository = "https://github.com/puniyu/feno"
+edition = "2024"
+rust-version = "1.88.0"
+
+[workspace.dependencies]
+reqwest = { version = "0.13.3", features = ["json"] }
+actix-web = { version = "4.13.0" }
+
+[package]
+name = "feno"
+version = "0.1.0"
+authors.workspace = true
+license.workspace = true
+readme.workspace = true
+homepage.workspace = true
+repository.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+actix-web.workspace = true
+feno_actix_web = { path = "./crates/feno_actix_web" }
+[profile.release]
+lto = "fat"
+opt-level = "z"
+incremental = false
+
+[profile.dev]
+lto = false
+opt-level = 1
+incremental = true

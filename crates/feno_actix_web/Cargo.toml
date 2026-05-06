@@ -1,0 +1,16 @@
+[package]
+name = "feno_actix_web"
+version = "0.1.0"
+authors.workspace = true
+license.workspace = true
+readme.workspace = true
+homepage.workspace = true
+repository.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+actix-web.workspace = true
+reqwest.workspace = true
+feno_github = { version = "0.1.0", path = "../feno_github" }
+
