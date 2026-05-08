@@ -10,7 +10,10 @@ edition.workspace = true
 rust-version.workspace = true
 
 [dependencies]
+http.workspace = true
 actix-web.workspace = true
 reqwest.workspace = true
+bytes = "1.11.0"
+serde_json = "1.0.149"
 feno_github = { version = "0.1.0", path = "../feno_github" }
 

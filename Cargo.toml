@@ -12,6 +12,7 @@ edition = "2024"
 rust-version = "1.88.0"
 
 [workspace.dependencies]
+http = { version = "1.4.0" }
 reqwest = { version = "0.13.3", features = ["json"] }
 actix-web = { version = "4.13.0" }
 

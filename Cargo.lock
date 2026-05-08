@@ -543,8 +543,11 @@ name = "feno_actix_web"
 version = "0.1.0"
 dependencies = [
  "actix-web",
+ "bytes",
  "feno_github",
+ "http 1.4.0",
  "reqwest",
+ "serde_json",
 ]
 
 [[package]]
@@ -559,8 +562,10 @@ dependencies = [
 name = "feno_github"
 version = "0.1.0"
 dependencies = [
+ "bytes",
  "http 1.4.0",
  "reqwest",
+ "serde_json",
 ]
 
 [[package]]
